@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="396" viewBox="0 0 760 396" role="img" aria-labelledby="poster-name poster-desc">
+<title id="poster-name">蓝湾观星夜活动海报校样</title>
+<desc id="poster-desc">练习用初版。8 月 16 日，19:00 至 21:00，北门草坪，限 60 人。</desc>
+<defs>
+ <linearGradient id="dusk" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#091944"/><stop offset=".59" stop-color="#103C8F"/><stop offset="1" stop-color="#357BE7"/></linearGradient>
+ <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#64DDFA"/><stop offset="1" stop-color="#1354C3"/></linearGradient>
+</defs>
+<rect width="760" height="396" fill="url(#dusk)"/>
+<g fill="#FFF"><circle cx="643" cy="77" r="1.65" opacity=".55"/><circle cx="494" cy="134" r="0.9" opacity=".83"/><circle cx="735" cy="72" r="0.9" opacity=".83"/><circle cx="586" cy="67" r="0.9" opacity=".55"/><circle cx="437" cy="118" r="1.65" opacity=".83"/><circle cx="678" cy="51" r="0.9" opacity=".83"/><circle cx="529" cy="40" r="0.9" opacity=".55"/><circle cx="380" cy="85" r="0.9" opacity=".83"/><circle cx="621" cy="12" r="1.65" opacity=".83"/><circle cx="472" cy="171" r="0.9" opacity=".55"/><circle cx="713" cy="35" r="0.9" opacity=".83"/><circle cx="564" cy="131" r="0.9" opacity=".83"/><circle cx="416" cy="109" r="1.65" opacity=".55"/><circle cx="657" cy="143" r="0.9" opacity=".83"/><circle cx="508" cy="58" r="0.9" opacity=".83"/><circle cx="359" cy="30" r="0.9" opacity=".55"/><circle cx="600" cy="58" r="1.65" opacity=".83"/><circle cx="451" cy="143" r="0.9" opacity=".83"/><circle cx="692" cy="109" r="0.9" opacity=".55"/><circle cx="543" cy="131" r="0.9" opacity=".83"/><circle cx="394" cy="35" r="1.65" opacity=".83"/><circle cx="635" cy="171" r="0.9" opacity=".55"/><circle cx="486" cy="12" r="0.9" opacity=".83"/><circle cx="727" cy="85" r="0.9" opacity=".83"/><circle cx="578" cy="40" r="1.65" opacity=".55"/><circle cx="429" cy="51" r="0.9" opacity=".83"/><circle cx="670" cy="118" r="0.9" opacity=".83"/><circle cx="521" cy="67" r="0.9" opacity=".55"/><circle cx="372" cy="72" r="1.65" opacity=".83"/><circle cx="613" cy="134" r="0.9" opacity=".83"/><circle cx="464" cy="77" r="0.9" opacity=".55"/><circle cx="705" cy="77" r="0.9" opacity=".83"/><circle cx="556" cy="133" r="1.65" opacity=".83"/><circle cx="407" cy="70" r="0.9" opacity=".55"/><circle cx="648" cy="64" r="0.9" opacity=".83"/><circle cx="499" cy="114" r="0.9" opacity=".83"/><circle cx="740" cy="45" r="1.65" opacity=".55"/><circle cx="591" cy="33" r="0.9" opacity=".83"/><circle cx="442" cy="78" r="0.9" opacity=".83"/><circle cx="683" cy="179" r="0.9" opacity=".55"/><circle cx="534" cy="161" r="1.65" opacity=".83"/><circle cx="385" cy="25" r="0.9" opacity=".83"/><circle cx="627" cy="120" r="0.9" opacity=".55"/><circle cx="478" cy="96" r="0.9" opacity=".83"/><circle cx="719" cy="129" r="1.65" opacity=".83"/><circle cx="570" cy="44" r="0.9" opacity=".55"/><circle cx="421" cy="14" r="0.9" opacity=".83"/><circle cx="662" cy="42" r="0.9" opacity=".83"/><circle cx="513" cy="125" r="1.65" opacity=".55"/><circle cx="364" cy="90" r="0.9" opacity=".83"/><circle cx="605" cy="112" r="0.9" opacity=".83"/><circle cx="456" cy="15" r="0.9" opacity=".55"/><circle cx="697" cy="149" r="1.65" opacity=".83"/></g>
+<circle cx="590" cy="98" r="64" fill="#9CDDFB" opacity=".12"/>
+<path d="M609 50A52 52 0 1 0 638 114A46 46 0 0 1 609 50Z" fill="#FFF1C0"/>
+<path d="M362 134L416 100L469 114L504 68L452 44L416 100" stroke="#A8DBFF" opacity=".78" fill="none"/>
+<g fill="#FAF8DD"><circle cx="362" cy="134" r="3"/><circle cx="469" cy="114" r="3.4"/><circle cx="504" cy="68" r="3.6"/><circle cx="452" cy="44" r="3"/><path d="M416 87l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g>
+<path d="M0 242Q120 246 246 233T485 217Q550 199 608 211Q695 208 760 165V330H0Z" fill="#2460B4"/>
+<path d="M0 268L157 261L329 239L455 248L760 225V335H0Z" fill="url(#lagoon)"/>
+<path d="M0 229Q88 225 175 251T401 289L0 312ZM760 184L692 212L653 241L544 252L760 256Z" fill="#102F70"/>
+<path d="M501 252h38m-153 8h100m99 4h67m-216 8h99m24 6h107m-295 3h64m36 6h93" fill="none" stroke="#B9EEFF" stroke-width="2.2" stroke-linecap="round" opacity=".84"/>
+<rect y="296" width="760" height="100" fill="#091A43"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+ <text x="39" y="46" font-size="16" fill="#BEE7FF" letter-spacing="3">模拟活动　/　练习校样</text>
+ <text x="36" y="126" font-size="55" font-weight="700" fill="white">蓝湾观星夜</text>
+ <text x="40" y="164" font-size="15" fill="#A8DFFF" letter-spacing="4">BLUE BAY　/　STAR NIGHT</text>
+ <text x="39" y="219" font-size="31" fill="#FFF1CB" font-weight="600">8 月 16 日</text>
+ <g font-size="15" letter-spacing="4" fill="#A7D5FF"><text x="40" y="326">活动时间</text><text x="339" y="326">地点</text><text x="589" y="326">名额</text></g>
+ <g fill="#FFF" font-weight="600" font-size="27"><text x="39" y="368">19:00 至 21:00</text><text x="338" y="368">北门草坪</text><text x="588" y="368">限 60 人</text></g>
+</g>
+<path d="M292 320v55M540 320v55" stroke="#48638F"/>
+</svg>

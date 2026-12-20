@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-20",
+  "chapters": 20,
+  "coverIcon": "assets/bluebook.svg",
+  "contentsEntries": 20,
+  "hanCharacters": 13212,
+  "figures": 20,
+  "prompts": 23,
+  "sourceUrls": 31,
+  "htmlBytes": 731370,
+  "sections": [
+    {
+      "title": "第一次打开 Gemini",
+      "id": "task-1",
+      "file": "01.md"
+    },
+    {
+      "title": "选模型，写清第一个问题",
+      "id": "task-2",
+      "file": "02.md"
+    },
+    {
+      "title": "上传文件和图片",
+      "id": "task-3",
+      "file": "03.md"
+    },
+    {
+      "title": "改写回答，找回旧对话",
+      "id": "task-4",
+      "file": "04.md"
+    },
+    {
+      "title": "管理历史和公开链接",
+      "id": "task-5",
+      "file": "05.md"
+    },
+    {
+      "title": "把变更记录写成群通知",
+      "id": "task-6",
+      "file": "06.md"
+    },
+    {
+      "title": "报名渠道该怎么比",
+      "id": "task-7",
+      "file": "07.md"
+    },
+    {
+      "title": "找出海报上的三处旧信息",
+      "id": "task-8",
+      "file": "08.md"
+    },
+    {
+      "title": "用 Deep Research 做调研",
+      "id": "task-9",
+      "file": "09.md"
+    },
+    {
+      "title": "核查来源和统计口径",
+      "id": "task-10",
+      "file": "10.md"
+    },
+    {
+      "title": "用 Canvas 修改长文",
+      "id": "task-11",
+      "file": "11.md"
+    },
+    {
+      "title": "把校对规则保存为 Gem",
+      "id": "task-12",
+      "file": "12.md"
+    },
+    {
+      "title": "生成插画，局部改图",
+      "id": "task-13",
+      "file": "13.md"
+    },
+    {
+      "title": "先写分镜，再生成视频",
+      "id": "task-14",
+      "file": "14.md"
+    },
+    {
+      "title": "用 Gemini Live 练习讲解",
+      "id": "task-15",
+      "file": "15.md"
+    },
+    {
+      "title": "连接邮箱、云端硬盘和日历",
+      "id": "task-16",
+      "file": "16.md"
+    },
+    {
+      "title": "把 Gmail 邮件整理到文档",
+      "id": "task-17",
+      "file": "17.md"
+    },
+    {
+      "title": "从表格做一页汇报",
+      "id": "task-18",
+      "file": "18.md"
+    },
+    {
+      "title": "设置和暂停定时操作",
+      "id": "task-19",
+      "file": "19.md"
+    },
+    {
+      "title": "找不到功能时怎么排查",
+      "id": "task-20",
+      "file": "20.md"
+    }
+  ]
+}
