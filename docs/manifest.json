@@ -2,13 +2,13 @@
   "version": "1.0",
   "date": "2026-12-20",
   "chapters": 20,
-  "coverIcon": "assets/bluebook.svg",
+  "coverIcon": "assets/brand.svg",
   "contentsEntries": 20,
-  "hanCharacters": 13212,
+  "hanCharacters": 13214,
   "figures": 20,
   "prompts": 23,
   "sourceUrls": 31,
-  "htmlBytes": 731370,
+  "htmlBytes": 745762,
   "sections": [
     {
       "title": "第一次打开 Gemini",

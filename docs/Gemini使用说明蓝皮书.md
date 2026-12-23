@@ -1,5 +1,7 @@
 # Gemini 使用说明蓝皮书
 
+<img src="assets/brand.svg" alt="Gemini 图标" width="88" height="88">
+
 初版 · 1.0 · 网页 · 手机 · 办公协作 · 2026 年 12 月 20 日核查
 
 ## 从一张写错时间的海报开始
